@@ -90,7 +90,11 @@ label {
   font-weight: 600;
 }
 
-input[type="email"],
+form > label:not(:first-of-type) {
+  margin-top: 0.5rem;
+}
+
+form > input:not([type="hidden"]),
 button {
   min-height: 3rem;
   padding: 0.625rem 1rem;
@@ -99,7 +103,7 @@ button {
   font: inherit;
 }
 
-input[type="email"] {
+form > input:not([type="hidden"]) {
   width: 100%;
   color: var(--ink);
   background: var(--paper-light);

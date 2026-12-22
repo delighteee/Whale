@@ -19,11 +19,13 @@
     <section class="signup" aria-labelledby="waitlist-title">
       <p class="status">Applications are closed</p>
       <h1 id="waitlist-title">Join the waitlist</h1>
-      <p class="intro">Leave your email and we’ll let you know when applications for the WHALE Fellowship reopen.</p>
+      <p class="intro">Leave your name and email and we’ll let you know when applications for the WHALE Fellowship reopen.</p>
 
       <form name="whale-waitlist" method="POST" action="/waitlist/thanks/" data-netlify="true" netlify-honeypot="bot-field">
         <input type="hidden" name="form-name" value="whale-waitlist">
         <p hidden><label>Leave this field blank <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+        <label for="name">Full name</label>
+        <input id="name" name="name" type="text" autocomplete="name" pattern=".*\S.*" required>
         <label for="email">Email address</label>
         <input id="email" name="email" type="email" autocomplete="email" maxlength="254" required>
         <button type="submit">Join the waitlist</button>
