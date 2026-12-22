@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Join the waitlist | WHALE Fellowship</title>
+  <meta name="description" content="Leave your email to hear when applications for the WHALE Fellowship reopen.">
+  <link rel="stylesheet" href="waitlist.css">
+</head>
+<body>
+  <header class="site-header">
+    <a href="../WHALE_Fellowship_Landing_Page_v2.html">
+      <img class="logo" src="../assets/whale-logo.png" alt="WHALE Fellowship home" width="528" height="127">
+    </a>
+    <a class="back-link" href="../WHALE_Fellowship_Landing_Page_v2.html">Back to the fellowship</a>
+  </header>
+
+  <main class="layout">
+    <section class="signup" aria-labelledby="waitlist-title">
+      <p class="status">Applications are closed</p>
+      <h1 id="waitlist-title">Join the waitlist</h1>
+      <p class="intro">Leave your email and we’ll let you know when applications for the WHALE Fellowship reopen.</p>
+
+      <form name="whale-waitlist" method="POST" action="/waitlist/thanks/" data-netlify="true" netlify-honeypot="bot-field">
+        <input type="hidden" name="form-name" value="whale-waitlist">
+        <p hidden><label>Leave this field blank <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+        <label for="email">Email address</label>
+        <input id="email" name="email" type="email" autocomplete="email" maxlength="254" required>
+        <button type="submit">Join the waitlist</button>
+      </form>
+    </section>
+    <img class="outreach" src="../assets/hero-bg.jpg" alt="Participants attending a Gynix Afrika community outreach session" width="1024" height="683">
+  </main>
+</body>
+</html>

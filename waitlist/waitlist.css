@@ -1,0 +1,140 @@
+@import url('https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Ibarra+Real+Nova:wght@600&display=swap');
+
+:root {
+  --paper: #f3ecda;
+  --paper-light: #fffaf0;
+  --ink: #15224a;
+  --ink-soft: #3b4874;
+  --accent: #c0353a;
+  --rule: #b5b2ad;
+  --gutter: clamp(1rem, 5vw, 4rem);
+  background: var(--paper);
+  color: var(--ink);
+  font: 1rem/1.5 'Geist', sans-serif;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  width: min(100%, 90rem);
+  margin: 0 auto;
+  padding: 0 var(--gutter) var(--gutter);
+}
+
+.site-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-block: 1.5rem;
+  border-bottom: 1px solid var(--rule);
+}
+
+.logo {
+  display: block;
+  width: clamp(7rem, 22vw, 11rem);
+  height: auto;
+}
+
+.back-link {
+  color: inherit;
+  font-size: 0.875rem;
+  font-weight: 500;
+  text-underline-offset: 0.25em;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(2rem, 6vw, 6rem);
+  padding-block: clamp(2.25rem, 7vw, 6rem);
+}
+
+.signup {
+  max-width: 32rem;
+}
+
+.status {
+  margin: 0 0 1rem;
+  color: var(--accent);
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+h1 {
+  margin: 0;
+  font: 600 clamp(2.75rem, 5.3vw, 5.5rem)/0.98 'Ibarra Real Nova', Georgia, serif;
+  letter-spacing: -0.045em;
+  text-wrap: balance;
+}
+
+.intro {
+  max-width: 37ch;
+  margin: 1.25rem 0 0;
+  color: var(--ink-soft);
+  font-size: clamp(1rem, 1.6vw, 1.125rem);
+}
+
+form {
+  display: grid;
+  gap: 0.5rem;
+  max-width: 24rem;
+  margin-top: 2rem;
+}
+
+label {
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+input[type="email"],
+button {
+  min-height: 3rem;
+  padding: 0.625rem 1rem;
+  border: 1px solid var(--ink);
+  border-radius: 4px;
+  font: inherit;
+}
+
+input[type="email"] {
+  width: 100%;
+  color: var(--ink);
+  background: var(--paper-light);
+}
+
+button {
+  margin-top: 0.25rem;
+  background: var(--ink);
+  color: var(--paper);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button:hover {
+  background: var(--ink-soft);
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.outreach {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-bottom: 0.375rem solid var(--accent);
+}
+
+@media (max-width: 700px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+
+  .site-header {
+    padding-block: 1rem;
+  }
+}
